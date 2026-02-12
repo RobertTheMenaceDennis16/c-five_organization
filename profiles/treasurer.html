@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Robert Dennis | C-F.I.V.E. Treasurer</title>
+    <style>
+        :root {
+            --bg: #050a14;
+            --card-bg: #0d172a;
+            --primary: #007bff;   /* Blue */
+            --secondary: #ff8c00; /* Orange */
+            --text-main: #f8f9fa;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .profile-container {
+            background: var(--card-bg);
+            width: 90%;
+            max-width: 600px;
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 140, 0, 0.2);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid var(--secondary);
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        h1 { margin: 10px 0; font-size: 2rem; }
+        .role-badge {
+            background: var(--secondary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .section {
+            text-align: left;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #1e293b;
+        }
+
+        h3 { color: var(--primary); margin-bottom: 10px; }
+
+        /* Skill Tags */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-tag {
+            background: rgba(0, 123, 255, 0.1);
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            color: var(--text-dim);
+        }
+
+        .contact-info a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .back-link:hover { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+<div class="profile-container">
+    <img src="https://via.placeholder.com/150" alt="Robert Dennis" class="profile-pic">
+    
+    <h1>Robert Dennis</h1>
+    <span class="role-badge">Treasurer</span>
+
+    <div class="section">
+        <h3>My Role in C-F.I.V.E.</h3>
+        <p>
+            As Treasurer, I manage the organization's budget and funding for workshops. 
+            I'll be ensuring we have the resources needed to host our workshop.
+        </p>
+    </div>
+
+    <div class="section">
+        <h3>Technical Skills</h3>
+        <div class="skills-container">
+            <span class="skill-tag">HTML/CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Financial Tracking</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Get In Touch</h3>
+        <p class="contact-info">
+            📧 Email: <a href="mailto:rdennis7@student.savannahstate.edu">rdennis7@student.savannahstate.edu</a><br>
+            💻 GitHub: <a href="https://github.com/RobertTheMenaceDennis16">github.com/RobertTheMenaceDennis16</a>
+        </p>
+    </div>
+
+    <a href="./index.html" class="back-link">← Back to Leadership Team</a>
+</div>
+
+</body>
+</html>

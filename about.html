@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | C-F.I.V.E.</title>
+    <style>
+        :root {
+            --bg: #050a14;        /* Deep Navy */
+            --card-bg: #0d172a;   /* Lighter Navy */
+            --primary: #007bff;   /* Electric Blue */
+            --secondary: #ff8c00; /* Vibrant Orange */
+            --text-main: #f8f9fa;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        /* Branding Accent */
+        .brand-text {
+            color: var(--secondary);
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .mission-box {
+            background: var(--card-bg);
+            border-left: 5px solid var(--secondary);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: left;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        /* Grid for Services */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .feature-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-10px);
+        }
+
+        .feature-card h3 {
+            color: var(--secondary);
+            margin-top: 0;
+        }
+
+        /* The Leader Button */
+        .btn-leader {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 18px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 140, 0, 0.4);
+        }
+
+        .btn-leader:hover {
+            background: var(--primary);
+            box-shadow: 0 4px 20px rgba(0, 123, 255, 0.5);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="brand-text">C-F.I.V.E.</h1>
+    <p style="font-size: 1.2rem; color: var(--text-dim);">Computer Science • Innovation • Vision • Excellence</p>
+
+    <div class="mission-box">
+        <h2>Our Mission</h2>
+        <p>We are a community of creators. <strong>C-F.I.V.E.</strong> was founded to provide students with the tools they need to succeed in the tech industry, focusing heavily on peer mentorship and real-world project development.</p>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3>Web Dev Assistance</h3>
+            <p>Struggling with CSS? Don't know where to host your site? We help you build and deploy a professional <strong>Portfolio Website</strong> from scratch.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Tech Workshops</h3>
+            <p>Hands-on sessions covering everything from Git commands to React frameworks and backend integration.</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="btn-leader">View Organization Leaders</a>
+</div>
+
+</body>
+</html>
